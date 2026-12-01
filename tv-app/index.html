@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Laptop Pult</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="hdmi" autoplay></video>
+  <div id="pad"></div>
+
+  <div id="status"><span id="dot"></span><span id="status-text">Запуск…</span></div>
+  <div id="debug"></div>
+
+  <div id="menu" class="hidden">
+    <h1>Laptop Pult</h1>
+    <div class="row">
+      <input id="text" type="text" placeholder="Текст для ноутбука (OK — отправить)">
+      <button data-cmd="text">Отправить</button>
+      <button data-cmd="k 0x08">⌫</button>
+      <button data-cmd="k 0x0D">Enter</button>
+    </div>
+    <div class="row">
+      <button data-cmd="combo 0x12 0x09">Alt+Tab</button>
+      <button data-cmd="k 0x5B">Пуск</button>
+      <button data-cmd="combo 0x5B 0x44">Рабочий стол</button>
+      <button data-cmd="osk">Экранная клавиатура</button>
+      <button data-cmd="combo 0x12 0x73">Закрыть окно</button>
+    </div>
+    <div class="row">
+      <button data-cmd="k 0xB3">⏯ Пауза</button>
+      <button data-cmd="k 0x46">F (полный экран)</button>
+      <button data-cmd="combo 0x12 0x25">← Назад</button>
+      <button data-cmd="k 0x74">F5</button>
+      <button data-cmd="mon">Сменить монитор</button>
+    </div>
+    <div class="row">
+      <span class="label">Вход HDMI:</span>
+      <button data-hdmi="1">1</button>
+      <button data-hdmi="2">2</button>
+      <button data-hdmi="3">3</button>
+      <button data-hdmi="4">4</button>
+      <span class="label">Ноутбук IP:</span>
+      <input id="ip" type="text" placeholder="авто">
+      <button data-action="reconnect">Подключить</button>
+      <button data-action="debug">Отладка</button>
+    </div>
+    <p class="hint">Синяя кнопка или «Назад» — закрыть меню</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

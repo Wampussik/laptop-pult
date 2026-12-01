@@ -1,0 +1,148 @@
+html, body {
+  margin: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: transparent;
+  font-family: "LG Display", "Museo Sans", sans-serif;
+  color: #fff;
+}
+
+#hdmi {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+}
+
+#pad {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  z-index: 1;
+}
+
+body.hide-pointer #pad {
+  cursor: none;
+}
+
+#status {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  z-index: 2;
+  padding: 10px 20px;
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.65);
+  font-size: 26px;
+  transition: opacity 0.6s;
+}
+
+#status.faded {
+  opacity: 0;
+}
+
+#dot {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background: #d29922;
+}
+
+#status.ok #dot {
+  background: #3fb950;
+}
+
+#status.bad #dot {
+  background: #f85149;
+}
+
+#debug {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  z-index: 2;
+  max-width: 1100px;
+  padding: 10px 16px;
+  background: rgba(0, 0, 0, 0.65);
+  font: 22px/1.35 monospace;
+  white-space: pre;
+  display: none;
+}
+
+body.debug #debug {
+  display: block;
+}
+
+#menu {
+  position: absolute;
+  left: 50%;
+  bottom: 60px;
+  z-index: 3;
+  width: 1500px;
+  margin-left: -790px;
+  padding: 30px 40px;
+  border-radius: 20px;
+  background: rgba(20, 24, 32, 0.92);
+}
+
+#menu.hidden {
+  display: none;
+}
+
+#menu h1 {
+  margin: 0 0 20px;
+  font-size: 34px;
+}
+
+.row {
+  margin-bottom: 18px;
+}
+
+#menu button,
+#menu input {
+  margin: 0 10px 10px 0;
+  padding: 14px 24px;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  background: #2d333b;
+  color: #fff;
+  font-size: 28px;
+  vertical-align: middle;
+}
+
+#menu button:hover,
+#menu button:focus,
+#menu input:focus {
+  border-color: #58a6ff;
+  outline: none;
+}
+
+#menu button.active {
+  background: #1f6feb;
+}
+
+#text {
+  width: 760px;
+}
+
+#ip {
+  width: 260px;
+}
+
+.label {
+  margin-right: 10px;
+  font-size: 28px;
+  vertical-align: middle;
+}
+
+.hint {
+  margin: 6px 0 0;
+  color: #8b949e;
+  font-size: 22px;
+}

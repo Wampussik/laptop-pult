@@ -1,0 +1,14 @@
+{
+  "id": "com.laptoppult.app",
+  "version": "0.1.1",
+  "vendor": "LaptopPult",
+  "type": "web",
+  "main": "index.html",
+  "title": "Laptop Pult",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#000000",
+  "iconColor": "#1f6feb",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}
